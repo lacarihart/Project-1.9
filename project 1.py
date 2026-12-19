@@ -1,0 +1,7 @@
+student_id = str(input("Please input a name and student ID: "))
+number1 = int(input("Please input a whole number."))
+number2 = int(input("Please input a second whole number."))
+print("The first number added to the second number is", number1 + number2)
+print("The first number plus 10 is: ", number1 + 10)
+print("The second number minus 5 is: ", number2 - 5)
+print(student_id)
